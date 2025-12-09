@@ -1,9 +1,8 @@
 package org.eddytucubal.dex_auth.dominio.dto;
 
 public record LoginResponseDto (
-    String token,
-    Long userId,
-    String email,
-    String rol
-){
+        Long id,
+        String username,
+        String email,
+        String token){
 }
